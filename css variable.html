@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> variable</title>
+    <style>
+
+:root{
+    --color: rgb(49, 81, 71);
+    --seccolor:rgb(72, 110, 100);
+}
+
+
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.nav{ background-color: var(--color);
+
+}
+ul,li{
+    list-style: none;
+    padding: 34px;
+}
+ul{
+    display: flex;
+}
+ul li:first-child{
+          --color: rgb(255, 56, 56);
+    background-color: var(--color,blue)
+}
+.container{     
+    background-color: var(--seccolor);
+}
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>home</li>
+            <li>about</li>
+            <li>contact</li>
+        </ul>
+    </div>
+    <div class="container">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Est voluptatum sapiente et. Libero quasi delectus dignissimos repellendus omnis tempore optio reprehenderit officiis ullam beatae illum nam quis ut temporibus, dolorum est enim fuga deserunt. Natus nulla minima iusto repudiandae nam quas, iure voluptates harum aperiam!
+    </div>
+</body>
+</html>

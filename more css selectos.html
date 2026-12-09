@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>more on css selectors
+    </title>
+    <style>
+/* .box:nth-child(odd){
+    background-color: aqua;
+} */
+/* .boxes::before{ content:"rohit is a good boy";
+} */
+/* .boxes::after{
+    content: "JAI BABA KI ";
+} */
+::selection{
+    color: brown;
+    background-color: black;
+}
+::first-letter{
+    color: rgb(1, 97, 25);
+}
+input::placeholder{
+    background-color: blueviolet;
+    color: chartreuse;
+}
+
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div class="box 1"> hello guys how are you</div>
+        <div class="box 2"> hello guys how are you</div>
+        <div class="box 3"> hello guys how are you</div>
+        <input type="text" placeholder="type your name here">
+    </div>
+</body>
+</html>
